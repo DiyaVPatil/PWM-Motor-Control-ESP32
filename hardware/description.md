@@ -1,4 +1,4 @@
-Note: files can be viewed on KiCad or by downloading the PDF versions. 
+Note: files can be viewed on KiCad or by downloading the PDF versions, because GitHub processes them as code:(
 ## PCB Design
 Designed entirely using KiCad.
 The design process included:
