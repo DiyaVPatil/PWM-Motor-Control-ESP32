@@ -1,5 +1,7 @@
 # ESP32 PWM Motor Controller
-Custom PCB-based motor controller designed in KiCad for efficient PWM speed control of brushed DC motors using an ESP32 microcontroller. Originally I built it on perfboard to use for a custom vehicle project but since costs to manufacture PCB's are slightly pricey (ouch!), I left it as a perfboard project BUT I did make a KiCad PCB for if I do ever decide to finally fabricate one:) 
+Custom PCB-based motor controller designed in KiCad for efficient PWM speed control of brushed DC motors using an ESP32 microcontroller. Originally I built it on perfboard to use for a custom vehicle project but since costs to manufacture PCB's are slightly pricey (ouch!), I left it as a perfboard project BUT I did make a KiCad PCB for if I do ever decide to finally fabricate one:) \
+\
+Also built a custom "Motor Dashboard" to actually set the desired speed in percentage (doing the PWM math behind the screen) and start/stop the motors. Offers individual motor control by connecting to the ESP32's wifi. 
 
 ## Features
 - ESP32-based PWM motor control
