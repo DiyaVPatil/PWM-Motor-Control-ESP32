@@ -39,9 +39,7 @@ ESP32-PWM-Motor-Controller/
 
 firmware/
 hardware/
-kicad/
 images and BOM/
-docs/
 README.md
 ```
 
