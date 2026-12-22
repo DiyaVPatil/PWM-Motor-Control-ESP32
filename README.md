@@ -45,5 +45,5 @@ README.md
 
 ## Author
 
-Diya Patil
+Diya Patil\
 UCR EE 29'
