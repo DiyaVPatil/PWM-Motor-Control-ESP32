@@ -25,10 +25,10 @@ Final custom KiCad PCB, after making improvements from the perfboard prototype a
 
 ## Future Improvements
 Firstly, actually fabricate a PCB [if the costs weren't an arm and a leg:( ]
-Real-time speed feedback on an OLED display
-Battery percentage monitoring
-Current sensing
-Bluetooth control
+- Real-time speed feedback on an OLED display
+- Battery percentage monitoring
+- Current sensing
+- Bluetooth control
 
 ## Repository Structure
 Note that there is a functionality video available under images and BOM
